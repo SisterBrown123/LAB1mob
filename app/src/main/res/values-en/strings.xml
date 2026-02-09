@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Business Card</string>
+
+    <string name="first_name">Romanov</string>
+    <string name="last_name">Denis</string>
+    <string name="group">Group: B23-191-1</string>
+    <string name="email">Email: csgo.twink2@gmail.com</string>
+    <string name="phone">Phone: +7 (999) 999-99-99</string>
+    <string name="telegram">Telegram: @whitemessiah</string>
+    
+    <string name="android_logo_description">Android Logo</string>
+</resources>
